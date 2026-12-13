@@ -417,7 +417,6 @@ run_doctor() {
   if [[ "$cloud" == Google* ]]; then
     warn "تم اكتشاف Google Cloud أو مؤشر عليه؛ لا تشغّل التعدين دون موافقة كتابية مسبقة من Google."
   fi
-  if [[ "$WALLET_ADDRESS" == *"" ]]; then :; fi
 }
 
 main() {
